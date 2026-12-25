@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Заказы</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><span class="brand">◈</span><strong>Заказы</strong><span class="live">● Лента</span></header>
+  <main>
+    <div class="filters">
+      <label>Способ связи <select id="contactType">
+        <option value="telegram" selected>Telegram</option>
+        <option value="exchange">Биржи</option>
+        <option value="all">Все способы</option>
+        <option value="unknown">Не определён</option>
+      </select></label>
+      <label>Категория <select id="category"><option value="">Все категории</option></select></label>
+      <label>Поиск <input id="search" placeholder="Сайт, бот…"></label>
+      <label>Сортировка <select id="sort"><option value="date">Сначала новые</option><option value="score">По оценке ИИ</option></select></label>
+    </div>
+    <div id="count"></div>
+    <section id="feed" aria-live="polite"></section>
+  </main>
+  <nav><button id="all" class="selected">▤ Заказы</button><button id="saved">♡ Избранное</button></nav>
+</body>
+</html>
